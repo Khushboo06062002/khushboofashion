@@ -1,0 +1,16 @@
+<?php
+$con = mysqli_connect('localhost','root','','login');
+
+if($con){
+    echo"login successful";
+}else{
+    echo"login not successfull";
+}
+mysqli_select_db($con, 'login');
+$email = $_POST['email'];
+$password = $_POST['password'];
+
+$query = " INSERT INTO `loginfile`( `email`, `password`) VALUES ('$email','$password')";
+mysqli_query($con,$query);
+
+?>

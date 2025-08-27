@@ -1,0 +1,89 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"><html><head><META http-equiv="Content-Type" content="text/html; charset=utf-8"><style></style></head><body><u></u>
+
+
+
+    
+    
+    
+    
+    
+
+
+
+<div>
+
+    <header>
+        <h3 class="m_logo">Leave Menegement</h3>
+        <u></u>
+            <a href="#m__" rel="noreferrer">Home</a>
+            <a href="#m__" rel="noreferrer">About</a>
+            <a href="#m__" rel="noreferrer">Services</a>
+            <a href="#m__" rel="noreferrer">Contact</a>
+            <button class="m_btnLogin-popup">Login</button>
+        <u></u>
+    </header>
+        <div class="m_wrapper">
+            <span class="m_icon-close"><u></u><u></u></span>
+            <div class="m_form-box m_login">
+                <h2>Login</h2>
+                <form action="#m__" target="_blank">
+                    <div class="m_input-box">
+                        <span class="m_icon"><u></u><u></u></span>
+                        <input type="email">
+                        <label>Email</label>
+                    </div>
+                    <div class="m_input-box">
+                        <span class="m_icon"><u></u><u></u></span>
+                        <input type="password">
+                        <label>password</label>
+                    </div>
+                    <div class="m_remember-forgot">
+                        <label><input type="checkbox">Remember me</label>
+                        <a href="#m__" rel="noreferrer">Forgot password?</a>
+                    </div>
+                    <button type="submit" class="m_btn">Login</button>
+                    <div class="m_login-register">
+                        <p>Don&#39;t have an account?<a href="#m__" class="m_register-link" rel="noreferrer">Register</a></p>
+                    </div>
+                </form>
+            </div>
+            <div class="m_form-box m_register">
+                <h2>Registration</h2>
+                <form action="#m__" target="_blank">
+                    <div class="m_input-box">
+                        <span class="m_icon"><u></u><u></u></span>
+                        <input type="text">
+                        <label>Username</label>
+                    </div>
+                    <div class="m_input-box">
+                        <span class="m_icon"><u></u><u></u></span>
+                        <input type="email">
+                        <label>Email</label>
+                    </div>
+                    <div class="m_input-box">
+                        <span class="m_icon"><u></u><u></u></span>
+                        <input type="password">
+                        <label>password</label>
+                    </div>
+                    <div class="m_remember-forgot">
+                        <label><input type="checkbox">I agree to the terms &amp; conditions </label>
+                    
+                    </div>
+                    <button type="submit" class="m_btn">Register</button>
+                    <div class="m_login-register">
+                        <p>Already have an account?<a href="#m__" class="m_login-link" rel="noreferrer">Login</a></p>
+                    </div>
+                </form>
+            </div>
+            
+        </div>
+
+
+
+    
+    
+    
+</div>
+
+
+</body></html>
